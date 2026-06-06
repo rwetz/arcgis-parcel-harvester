@@ -1,0 +1,371 @@
+{
+  "_comment": "GIS Scraper State Configuration. bbox = [min_lon, min_lat, max_lon, max_lat] (WGS84). Add state-specific ArcGIS server URLs to state_servers for each state you want to harvest.",
+  "national_servers": [
+    {
+      "crawl_root": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services/soils",
+      "server_base": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services",
+      "label": "NRCS-Soils",
+      "description": "USDA NRCS Soil Survey (STATSGO/SSURGO)",
+      "bbox_filter": true
+    },
+    {
+      "crawl_root": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services/easements",
+      "server_base": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services",
+      "label": "NRCS-Easements",
+      "description": "USDA NRCS Conservation Easements",
+      "bbox_filter": true
+    },
+    {
+      "crawl_root": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services/land_use_land_cover",
+      "server_base": "https://nrcsgeoservices.sc.egov.usda.gov/arcgis/rest/services",
+      "label": "NRCS-LandUse",
+      "description": "USDA NRCS Land Use and Land Cover",
+      "bbox_filter": true
+    },
+    {
+      "crawl_root": "https://gis.blm.gov/arcgis/rest/services/Cadastral",
+      "server_base": "https://gis.blm.gov/arcgis/rest/services",
+      "label": "BLM-Cadastral",
+      "description": "BLM Cadastral Survey (PLSS grid)",
+      "bbox_filter": true
+    },
+    {
+      "crawl_root": "https://gis.blm.gov/arcgis/rest/services/lands",
+      "server_base": "https://gis.blm.gov/arcgis/rest/services",
+      "label": "BLM-Lands",
+      "description": "BLM Federal Land Ownership",
+      "bbox_filter": true
+    },
+    {
+      "crawl_root": "https://gis.blm.gov/arcgis/rest/services/range",
+      "server_base": "https://gis.blm.gov/arcgis/rest/services",
+      "label": "BLM-Range",
+      "description": "BLM Range Management (Grazing Allotments)",
+      "bbox_filter": true
+    }
+  ],
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "abbrev": "AL",
+      "bbox": [-88.47, 30.22, -84.89, 35.01],
+      "state_servers": []
+    },
+    "AK": {
+      "name": "Alaska",
+      "abbrev": "AK",
+      "bbox": [-179.15, 51.21, -129.99, 71.35],
+      "state_servers": []
+    },
+    "AZ": {
+      "name": "Arizona",
+      "abbrev": "AZ",
+      "bbox": [-114.82, 31.33, -109.04, 37.00],
+      "state_servers": []
+    },
+    "AR": {
+      "name": "Arkansas",
+      "abbrev": "AR",
+      "bbox": [-94.62, 33.00, -89.64, 36.50],
+      "state_servers": []
+    },
+    "CA": {
+      "name": "California",
+      "abbrev": "CA",
+      "bbox": [-124.41, 32.53, -114.13, 42.01],
+      "state_servers": []
+    },
+    "CO": {
+      "name": "Colorado",
+      "abbrev": "CO",
+      "bbox": [-109.06, 36.99, -102.04, 41.00],
+      "state_servers": []
+    },
+    "CT": {
+      "name": "Connecticut",
+      "abbrev": "CT",
+      "bbox": [-73.73, 40.99, -71.79, 42.05],
+      "state_servers": []
+    },
+    "DE": {
+      "name": "Delaware",
+      "abbrev": "DE",
+      "bbox": [-75.79, 38.45, -74.98, 39.84],
+      "state_servers": []
+    },
+    "FL": {
+      "name": "Florida",
+      "abbrev": "FL",
+      "bbox": [-87.63, 24.52, -80.03, 31.00],
+      "state_servers": []
+    },
+    "GA": {
+      "name": "Georgia",
+      "abbrev": "GA",
+      "bbox": [-85.61, 30.36, -80.84, 35.00],
+      "state_servers": []
+    },
+    "HI": {
+      "name": "Hawaii",
+      "abbrev": "HI",
+      "bbox": [-178.33, 18.91, -154.81, 28.40],
+      "state_servers": []
+    },
+    "ID": {
+      "name": "Idaho",
+      "abbrev": "ID",
+      "bbox": [-117.24, 41.99, -111.04, 49.00],
+      "state_servers": []
+    },
+    "IL": {
+      "name": "Illinois",
+      "abbrev": "IL",
+      "bbox": [-91.51, 36.97, -87.02, 42.51],
+      "state_servers": []
+    },
+    "IN": {
+      "name": "Indiana",
+      "abbrev": "IN",
+      "bbox": [-88.10, 37.77, -84.78, 41.76],
+      "state_servers": []
+    },
+    "IA": {
+      "name": "Iowa",
+      "abbrev": "IA",
+      "bbox": [-96.64, 40.38, -90.14, 43.50],
+      "state_servers": []
+    },
+    "KS": {
+      "name": "Kansas",
+      "abbrev": "KS",
+      "bbox": [-102.05, 36.99, -94.59, 40.00],
+      "state_servers": []
+    },
+    "KY": {
+      "name": "Kentucky",
+      "abbrev": "KY",
+      "bbox": [-89.57, 36.50, -81.96, 39.15],
+      "state_servers": []
+    },
+    "LA": {
+      "name": "Louisiana",
+      "abbrev": "LA",
+      "bbox": [-94.04, 28.93, -88.82, 33.02],
+      "state_servers": []
+    },
+    "ME": {
+      "name": "Maine",
+      "abbrev": "ME",
+      "bbox": [-71.08, 43.06, -66.95, 47.46],
+      "state_servers": []
+    },
+    "MD": {
+      "name": "Maryland",
+      "abbrev": "MD",
+      "bbox": [-79.49, 37.89, -74.99, 39.72],
+      "state_servers": []
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "abbrev": "MA",
+      "bbox": [-73.51, 41.24, -69.93, 42.89],
+      "state_servers": []
+    },
+    "MI": {
+      "name": "Michigan",
+      "abbrev": "MI",
+      "bbox": [-90.42, 41.70, -82.42, 48.31],
+      "state_servers": []
+    },
+    "MN": {
+      "name": "Minnesota",
+      "abbrev": "MN",
+      "bbox": [-97.24, 43.50, -89.49, 49.38],
+      "state_servers": []
+    },
+    "MS": {
+      "name": "Mississippi",
+      "abbrev": "MS",
+      "bbox": [-91.66, 30.18, -88.10, 34.99],
+      "state_servers": []
+    },
+    "MO": {
+      "name": "Missouri",
+      "abbrev": "MO",
+      "bbox": [-95.77, 35.99, -89.10, 40.62],
+      "state_servers": []
+    },
+    "MT": {
+      "name": "Montana",
+      "abbrev": "MT",
+      "bbox": [-116.05, 44.36, -104.04, 49.00],
+      "state_servers": []
+    },
+    "NE": {
+      "name": "Nebraska",
+      "abbrev": "NE",
+      "bbox": [-104.05, 40.00, -95.31, 43.00],
+      "state_servers": []
+    },
+    "NV": {
+      "name": "Nevada",
+      "abbrev": "NV",
+      "bbox": [-120.00, 35.00, -114.04, 42.00],
+      "state_servers": []
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "abbrev": "NH",
+      "bbox": [-72.56, 42.70, -70.70, 45.31],
+      "state_servers": []
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "abbrev": "NJ",
+      "bbox": [-75.56, 38.93, -73.90, 41.36],
+      "state_servers": []
+    },
+    "NM": {
+      "name": "New Mexico",
+      "abbrev": "NM",
+      "bbox": [-109.05, 31.33, -103.00, 37.00],
+      "state_servers": []
+    },
+    "NY": {
+      "name": "New York",
+      "abbrev": "NY",
+      "bbox": [-79.76, 40.50, -71.86, 45.01],
+      "state_servers": []
+    },
+    "NC": {
+      "name": "North Carolina",
+      "abbrev": "NC",
+      "bbox": [-84.32, 33.84, -75.46, 36.59],
+      "state_servers": []
+    },
+    "ND": {
+      "name": "North Dakota",
+      "abbrev": "ND",
+      "bbox": [-104.05, 45.93, -96.55, 49.00],
+      "state_servers": []
+    },
+    "OH": {
+      "name": "Ohio",
+      "abbrev": "OH",
+      "bbox": [-84.82, 38.40, -80.52, 41.98],
+      "state_servers": []
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "abbrev": "OK",
+      "bbox": [-103.00, 33.62, -94.43, 37.00],
+      "state_servers": []
+    },
+    "OR": {
+      "name": "Oregon",
+      "abbrev": "OR",
+      "bbox": [-124.56, 41.99, -116.46, 46.24],
+      "state_servers": []
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "abbrev": "PA",
+      "bbox": [-80.52, 39.72, -74.69, 42.27],
+      "state_servers": []
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "abbrev": "RI",
+      "bbox": [-71.91, 41.15, -71.12, 42.02],
+      "state_servers": []
+    },
+    "SC": {
+      "name": "South Carolina",
+      "abbrev": "SC",
+      "bbox": [-83.35, 32.04, -78.55, 35.22],
+      "state_servers": []
+    },
+    "SD": {
+      "name": "South Dakota",
+      "abbrev": "SD",
+      "bbox": [-104.06, 42.48, -96.44, 45.94],
+      "state_servers": [
+        {
+          "crawl_root": "https://sdgis.sd.gov/arcgis1/rest/services",
+          "server_base": null,
+          "label": "SD-GIS",
+          "description": "SD GIS Main Server (parcels, boundaries, admin)",
+          "bbox_filter": false
+        },
+        {
+          "crawl_root": "https://ert.gfp.sd.gov/arcgis/rest/services",
+          "server_base": null,
+          "label": "SD-GFP",
+          "description": "SD Game, Fish & Parks (wildlife, wetlands, soils)",
+          "bbox_filter": false
+        },
+        {
+          "crawl_root": "https://sdgis.sd.gov/host/rest/services/Hosted",
+          "server_base": "https://sdgis.sd.gov/host/rest/services",
+          "label": "SD-Hosted",
+          "description": "SD Hosted Services (DOR parcels/tax, PLSS, conservation districts)",
+          "bbox_filter": false
+        }
+      ]
+    },
+    "TN": {
+      "name": "Tennessee",
+      "abbrev": "TN",
+      "bbox": [-90.31, 34.98, -81.65, 36.68],
+      "state_servers": []
+    },
+    "TX": {
+      "name": "Texas",
+      "abbrev": "TX",
+      "bbox": [-106.65, 25.84, -93.51, 36.50],
+      "state_servers": []
+    },
+    "UT": {
+      "name": "Utah",
+      "abbrev": "UT",
+      "bbox": [-114.05, 37.00, -109.04, 42.00],
+      "state_servers": []
+    },
+    "VT": {
+      "name": "Vermont",
+      "abbrev": "VT",
+      "bbox": [-73.44, 42.73, -71.50, 45.01],
+      "state_servers": []
+    },
+    "VA": {
+      "name": "Virginia",
+      "abbrev": "VA",
+      "bbox": [-83.68, 36.54, -75.24, 39.47],
+      "state_servers": []
+    },
+    "WA": {
+      "name": "Washington",
+      "abbrev": "WA",
+      "bbox": [-124.73, 45.54, -116.92, 49.00],
+      "state_servers": []
+    },
+    "WV": {
+      "name": "West Virginia",
+      "abbrev": "WV",
+      "bbox": [-82.64, 37.20, -77.72, 39.72],
+      "state_servers": []
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "abbrev": "WI",
+      "bbox": [-92.89, 42.49, -86.25, 47.08],
+      "state_servers": []
+    },
+    "WY": {
+      "name": "Wyoming",
+      "abbrev": "WY",
+      "bbox": [-111.05, 40.99, -104.05, 45.00],
+      "state_servers": []
+    }
+  }
+}

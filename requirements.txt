@@ -1,0 +1,19 @@
+# ArcGIS Parcel Harvester — Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Tested on Python 3.13.
+
+# HTTP requests — used for all ArcGIS REST API calls
+requests>=2.31.0
+
+# Geospatial data — reading/writing GeoPackage and Shapefile formats,
+# GeoDataFrame construction from GeoJSON feature collections
+geopandas>=0.14.0
+
+# DataFrame operations — batch concatenation and index management
+pandas>=2.0.0
+
+# HTML parsing — used by discover.py for extracting URLs from web pages
+beautifulsoup4>=4.12.0
