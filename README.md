@@ -165,9 +165,16 @@ Then run: `python scripts/harvest.py --state TX`
 
 ## Python Environment
 
-Requires Python 3.13+ with `requests` and `geopandas`:
+Requires Python 3.13+ with `requests` and `geopandas`. A virtual environment keeps
+the dependencies isolated and works the same on Linux, macOS, and Windows:
 
 ```bash
-# If running into "No module named 'requests'" errors, use the full path:
-C:\Users\Ryan\AppData\Local\Programs\Python\Python313\python.exe scripts/harvest.py --state SD
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python scripts/harvest.py --state SD
 ```
+
+If you see `No module named 'requests'`, the script is running under a different
+interpreter than the one you installed into — activate the venv (or invoke its
+`python` directly) and retry.
