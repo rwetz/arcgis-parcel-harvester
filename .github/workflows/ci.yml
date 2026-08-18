@@ -14,8 +14,8 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - run: pip install ruff
@@ -31,8 +31,8 @@ jobs:
       matrix:
         python-version: ["3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
@@ -52,8 +52,8 @@ jobs:
   package:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - run: pip install build twine
@@ -64,7 +64,13 @@ jobs:
       - name: Confirm the state config ships inside the wheel
         # states.json is package data, not source. If it is left out of the
         # wheel the tool installs cleanly and then fails on first run.
-        run: python -c "
-          import zipfile, glob, sys;
-          names = zipfile.ZipFile(glob.glob('dist/*.whl')[0]).namelist();
-          sys.exit(0 if 'arcgis_harvester/data/states.json' in names else 'states.json missing from the wheel')"
+        run: |
+          python - <<'PY'
+          import glob, sys, zipfile
+
+          wheel = glob.glob("dist/*.whl")[0]
+          names = zipfile.ZipFile(wheel).namelist()
+          if "arcgis_harvester/data/states.json" not in names:
+              sys.exit(f"states.json missing from {wheel}")
+          print(f"states.json present in {wheel}")
+          PY
