@@ -39,7 +39,7 @@ log = logging.getLogger(__name__)
 
 DEFAULT_USER_AGENT = (
     f"arcgis-parcel-harvester/{_package_version} "
-    "(+https://github.com/rwetz00/arcgis-parcel-harvester)"
+    "(+https://github.com/rwetz/arcgis-parcel-harvester)"
 )
 
 #: Minimum seconds between two requests to the same host.

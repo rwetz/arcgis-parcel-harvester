@@ -37,7 +37,7 @@ dev = [
 arcgis-harvest = "arcgis_harvester.cli:main"
 
 [project.urls]
-Repository = "https://github.com/rwetz00/arcgis-parcel-harvester"
+Repository = "https://github.com/rwetz/arcgis-parcel-harvester"
 
 [tool.setuptools.packages.find]
 where = ["src"]

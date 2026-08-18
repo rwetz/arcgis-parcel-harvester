@@ -1,6 +1,6 @@
 # ArcGIS Parcel Harvester
 
-[![CI](https://github.com/rwetz00/arcgis-parcel-harvester/actions/workflows/ci.yml/badge.svg)](https://github.com/rwetz00/arcgis-parcel-harvester/actions/workflows/ci.yml)
+[![CI](https://github.com/rwetz/arcgis-parcel-harvester/actions/workflows/ci.yml/badge.svg)](https://github.com/rwetz/arcgis-parcel-harvester/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
