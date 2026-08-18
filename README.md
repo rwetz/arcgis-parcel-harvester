@@ -186,7 +186,7 @@ the wrong extent.
 
 ```bash
 pip install -e ".[dev]"
-pytest                       # 225 tests
+pytest                       # 231 tests
 pytest --cov                 # with coverage
 ruff check . && ruff format --check .
 ```
